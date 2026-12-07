@@ -1,6 +1,7 @@
 import startupsJson from "@/data/startups.json";
 import foundersJson from "@/data/founders.json";
 import detailsJson from "@/data/details.json";
+import emailsJson from "@/data/emails.json";
 import { load, save } from "./store";
 
 export type Signal = { kind: "funding" | "launch" | "hiring" | "press"; text: string; url: string; date?: string };
@@ -20,57 +21,88 @@ export type Founder = {
   eduDetail?: string[];
 };
 
-// Layer 1: data/details.json (files). Layer 2: edits you make inside the app (browser). Both sit on top of the base JSON.
+// Layer 1: data/details.json + data/emails.json (files). Layer 2: edits inside the app (browser).
 type Details = { startups?: Record<string, Partial<Startup>>; founders?: Record<string, Partial<Founder>> };
-const d = detailsJson as Details;
-const asArray = <T,>(x: unknown): T[] => (Array.isArray(x) ? (x as T[]) : []);
+const d = detailsJson as unknown as Details;
+const em = emailsJson as unknown as Record<string, string>;
+
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const asArray = <T,>(x: unknown): T[] => (Array.isArray(x) ? (x as T[]) : []);
+
+// founders.json agar { founders: { "Name": {...} } } shape mein ho to usse bhi padh lo
+const asMap = (x: unknown): Record<string, Partial<Founder>> => {
+  if (x && typeof x === "object" && !Array.isArray(x)) {
+    const f = (x as { founders?: unknown }).founders;
+    if (f && typeof f === "object" && !Array.isArray(f)) return f as Record<string, Partial<Founder>>;
+  }
+  return {};
+};
 
 export const startups: Startup[] = asArray<Startup>(startupsJson).map((s) => ({
   ...s,
   ...(d.startups?.[s.name] ?? {}),
 }));
 
+function ensureStartup(org: string): string {
+  const hit = startups.find((s) => s.name.toLowerCase() === org.toLowerCase());
+  if (hit) return hit.id;
+  const id = slug(org) || "unknown";
+  if (!startups.some((s) => s.id === id)) {
+    startups.push({
+      id, name: org, domain: "", website: "", careersUrl: null, linkedin: null,
+      sector: "", stage: "", city: "", why: "", sourceUrl: "",
+    });
+  }
+  return id;
+}
+
+const detailMap: Record<string, Partial<Founder>> = { ...asMap(foundersJson), ...(d.founders ?? {}) };
 const baseFounders = asArray<Founder>(foundersJson);
 const known = new Set(baseFounders.map((f) => f.name));
 
-// details.json mein jo founders hain par founders.json mein nahi, unke liye record banao
-const extraFounders: Founder[] = Object.entries(d.founders ?? {})
+// Missing fields ko defaults do, taaki kahin undefined crash na ho
+const fill = (f: Partial<Founder> & { name: string }): Founder =>
+  ({
+    id: slug(f.name), role: "", startupId: "", city: "",
+    education: [], pastCompanies: [], skills: [], interests: [],
+    sourceUrl: "", linkedin: null, twitter: null,
+    email: null, emailStatus: "unknown", emailSource: null,
+    ...f,
+  }) as Founder;
+
+const withEmail = (f: Founder): Founder => {
+  const e = em[f.name];
+  return e ? { ...f, email: e, emailStatus: f.emailStatus === "verified" ? "verified" : "manual", emailSource: "your sheet" } : f;
+};
+
+const extraFounders: Founder[] = Object.entries(detailMap)
   .filter(([name]) => !known.has(name))
   .map(([name, det]) => {
     const exp = det.experience ?? [];
-    const main = exp.find((e) => /founder|ceo|cto|cpo|coo/i.test(e.role)) ?? exp[0];
-    const startupId = slug(main?.org ?? name);
-    if (!startups.some((s) => s.id === startupId)) {
-      startups.push({
-        id: startupId, name: main?.org ?? name, domain: "", website: "", careersUrl: null,
-        linkedin: null, sector: "", stage: "", city: "", why: "", sourceUrl: "",
-      });
-    }
-    return {
-      id: slug(name), name, role: main?.role ?? "Founder", startupId, city: "",
-      education: [], pastCompanies: [], skills: [], interests: [],
-      sourceUrl: "", linkedin: null, twitter: null,
-      email: null, emailStatus: "unknown", emailSource: null,
-      ...det,
-    } as Founder;
+    const isFounder = (e: { role: string }) => /founder|ceo|cto|cpo|coo/i.test(e.role);
+    const main =
+      exp.find((e) => isFounder(e) && /present/i.test(e.period ?? "")) ?? exp.find(isFounder) ?? exp[0];
+    return withEmail(
+      fill({
+        name,
+        role: main?.role ?? "Founder",
+        startupId: ensureStartup(main?.org ?? name),
+        ...det,
+      }),
+    );
   });
 
 export const founders: Founder[] = [
-  ...baseFounders.map((f) => ({ ...f, ...(d.founders?.[f.name] ?? {}) })),
+  ...baseFounders.map((f) => withEmail(fill({ ...f, ...(detailMap[f.name] ?? {}) }))),
   ...extraFounders,
 ];
+
 export const startupOf = (id: string): Startup =>
   startups.find((s) => s.id === id) ??
   ({
     id, name: "Unknown startup", domain: "", website: "", careersUrl: null, linkedin: null,
-    sector: "", stage: "", why: "", sourceUrl: "",
+    sector: "", stage: "", city: "", why: "", sourceUrl: "",
   } as Startup);
-
-// export const startupOf = (id: string) => startups.find((s) => s.id === id)!;
-// export const startups: Startup[] = (startupsJson as Startup[]).map((s) => ({ ...s, ...(d.startups?.[s.name] ?? {}) }));
-// export const founders: Founder[] = (foundersJson as Founder[]).map((f) => ({ ...f, ...(d.founders?.[f.name] ?? {}) }));
-// export const startupOf = (id: string) => startups.find((s) => s.id === id)!;
 
 type Ov = { founders: Record<string, Partial<Founder>>; startups: Record<string, Partial<Startup>> };
 const OV = "overrides";

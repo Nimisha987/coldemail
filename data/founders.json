@@ -23,19 +23,6 @@
         { "role": "Software Engineer", "org": "Digital Quotient", "period": "May 2014 – Jul 2014" }
       ]
     },
-    "Abhinav Airan": {
-      "education": ["IIT Kanpur"],
-      "pastCompanies": ["Nu10", "Dayanand Medical College & Hospital", "IIT Ropar"],
-      "eduDetail": ["Dual Degree, Physics and Bioengineering · 2016–2021 · IIT Kanpur"],
-      "experience": [
-        { "role": "AVP, AI Product Management", "org": "Nu10", "period": "Jul 2025 – Present" },
-        { "role": "CEO", "org": "Magnimus", "period": "Jun 2023 – Jul 2025" },
-        { "role": "Co-Founder & Product Architect", "org": "Magnimus", "period": "Jan 2022 – Jun 2023" },
-        { "role": "Research Consultant", "org": "Dayanand Medical College & Hospital", "period": "Jan 2023 – Jun 2023" },
-        { "role": "Product Engineer", "org": "IIT Ropar, Medical Devices Laboratory", "period": "Jul 2021 – Dec 2021" },
-        { "role": "Masters Research", "org": "IIT Kanpur, Laboratory of Neural Systems", "period": "Dec 2019 – Dec 2021" }
-      ]
-    },
     "Ishendra Agarwal": {
       "education": ["IIT Kanpur"],
       "pastCompanies": ["Guild Capital", "Boston Consulting Group", "Twigly Foods", "HidnChat"],

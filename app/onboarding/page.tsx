@@ -3,13 +3,16 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Shell from "@/components/Shell";
 import Picker from "@/components/Picker";
-import { extractFacts, type Profile } from "@/lib/extract";
+import { extractProfile, type Profile } from "@/lib/extract";
 import { SKILLS, INTERESTS, CITIES, OFFERS, EDUCATION, COMPANIES } from "@/lib/options";
 import { load, save } from "@/lib/store";
 
 const csv = (s: string) => s.split(",").map((x) => x.trim()).filter(Boolean);
 const lines = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean);
-type F = { education: string; pastCompanies: string; skills: string[]; interests: string[]; city: string; offers: string[]; proof: string };
+type F = {
+  education: string; pastCompanies: string; skills: string[]; interests: string[]; city: string;
+  offers: string[]; proof: string; gradYear: string; availFrom: string; availTo: string;
+};
 
 export default function Onboarding() {
   const router = useRouter();
@@ -19,13 +22,18 @@ export default function Onboarding() {
   const [f, setF] = useState<F | null>(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [note, setNote] = useState("");
 
   // If you already saved a profile, open it for editing.
   useEffect(() => {
     const s = load<Profile | null>("profile", null);
     if (!s) return;
     setName(s.name); setGoal(s.goal);
-    setF({ education: s.education.join(", "), pastCompanies: s.pastCompanies.join(", "), skills: s.skills, interests: s.interests, city: s.city, offers: s.offers ?? [], proof: (s.proof ?? []).join("\n") });
+    setF({
+      education: s.education.join(", "), pastCompanies: s.pastCompanies.join(", "), skills: s.skills, interests: s.interests,
+      city: s.city, offers: s.offers ?? [], proof: (s.proof ?? []).join("\n"),
+      gradYear: s.gradYear ?? "", availFrom: s.availFrom ?? "", availTo: s.availTo ?? "",
+    });
   }, []);
 
   async function onFile(file: File) {
@@ -41,19 +49,45 @@ export default function Onboarding() {
           out += c.items.map((it) => ("str" in it ? it.str + (it.hasEOL ? "\n" : " ") : "")).join("") + "\n\n";
         }
         setText(out);
-      } else setText(await file.text());
+        // Auto-extract as soon as the PDF is read
+        runExtract(out);
+      } else {
+        const t = await file.text();
+        setText(t);
+        runExtract(t);
+      }
     } catch { setErr("Could not read that file. Paste your CV text below instead."); }
     setBusy(false);
   }
 
-  function extract() {
-    const x = extractFacts(text);
-    setF({ education: x.education.join(", "), pastCompanies: x.pastCompanies.join(", "), skills: x.skills, interests: x.interests, city: x.city, offers: f?.offers ?? [], proof: f?.proof ?? "" });
+  // Fills only EMPTY fields, so anything you already typed stays.
+  function runExtract(src: string) {
+    const x = extractProfile(src);
+    if (x.name && !name.trim()) setName(x.name);
+    setF((cur) => ({
+      education: cur?.education || (x.education ?? []).join(", "),
+      pastCompanies: cur?.pastCompanies || (x.pastCompanies ?? []).join(", "),
+      skills: cur?.skills?.length ? cur.skills : x.skills ?? [],
+      interests: cur?.interests?.length ? cur.interests : x.interests ?? [],
+      city: cur?.city || x.city || "",
+      offers: cur?.offers ?? [],
+      proof: cur?.proof || (x.proof ?? []).join("\n"),
+      gradYear: cur?.gradYear || x.gradYear || "",
+      availFrom: cur?.availFrom ?? "",
+      availTo: cur?.availTo ?? "",
+    }));
+    const got = [x.name && "name", x.education?.length && "education", x.skills?.length && "skills", x.pastCompanies?.length && "companies", x.proof?.length && "proof of work", x.gradYear && "graduation year"].filter(Boolean);
+    setNote(got.length ? `Found: ${got.join(", ")}. Please check each field below.` : "Could not find much. Fill the fields below by hand.");
   }
 
   function go() {
     if (!f || !name.trim()) { setErr("Add your name and extract your facts first."); return; }
-    save("profile", { name: name.trim(), goal, education: csv(f.education), pastCompanies: csv(f.pastCompanies), skills: f.skills, interests: f.interests, city: f.city.trim(), offers: f.offers, proof: lines(f.proof) });
+    save("profile", {
+      name: name.trim(), goal,
+      education: csv(f.education), pastCompanies: csv(f.pastCompanies), skills: f.skills, interests: f.interests,
+      city: f.city.trim(), offers: f.offers, proof: lines(f.proof),
+      gradYear: f.gradYear.trim() || undefined, availFrom: f.availFrom || undefined, availTo: f.availTo || undefined,
+    });
     router.push("/people");
   }
 
@@ -66,7 +100,8 @@ export default function Onboarding() {
         <label className="lbl">{text ? "Text we read from your CV (you can edit it)" : "…or paste your CV text"}
           <textarea className="inp cvtext" rows={10} value={text} onChange={(e) => setText(e.target.value)} placeholder="Education, experience, skills…" /></label>
         {err && <p className="err">{err}</p>}
-        <button className="btn blue" disabled={busy || !text.trim()} onClick={extract}>{busy ? "Reading…" : "Extract my facts"}</button>
+        {note && <p className="okmsg">{note}</p>}
+        <button className="btn blue" disabled={busy || !text.trim()} onClick={() => runExtract(text)}>{busy ? "Reading…" : "Extract my facts"}</button>
       </div>
 
       {f && (
@@ -75,6 +110,15 @@ export default function Onboarding() {
           <p className="psub" style={{ margin: 0 }}>Pick from the lists or type your own. Only these facts are used to match and write.</p>
 
           <Picker label="Education" options={EDUCATION} value={csv(f.education)} onChange={(v) => setF({ ...f, education: v.join(", ") })} placeholder="Select or type your college" />
+          <div className="fgrid">
+            <label className="lbl">Graduation year
+              <input className="inp" type="number" min={2024} max={2035} placeholder="e.g. 2028" value={f.gradYear} onChange={(e) => setF({ ...f, gradYear: e.target.value })} /></label>
+            <span />
+            <label className="lbl">Available from
+              <input className="inp" type="month" value={f.availFrom} onChange={(e) => setF({ ...f, availFrom: e.target.value })} /></label>
+            <label className="lbl">Available until
+              <input className="inp" type="month" min={f.availFrom || undefined} value={f.availTo} onChange={(e) => setF({ ...f, availTo: e.target.value })} /></label>
+          </div>
           <Picker label="Past companies" options={COMPANIES} value={csv(f.pastCompanies)} onChange={(v) => setF({ ...f, pastCompanies: v.join(", ") })} placeholder="Select or type a company" />
           <Picker label="Skills" options={SKILLS} value={f.skills} onChange={(v) => setF({ ...f, skills: v })} placeholder="Select or type your skills" />
           <Picker label="Interests" options={INTERESTS} value={f.interests} onChange={(v) => setF({ ...f, interests: v })} placeholder="Select or type your interests" />
