@@ -1,0 +1,842 @@
+{
+  "startups": {},
+  "founders": {
+    "Dilsher Malhi": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["EPFL"],
+      "eduDetail": ["B.Tech, Chemical Engineering · 2013–2017 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder", "org": "Zupee", "period": "Jan 2018 – Present" },
+        { "role": "Research Associate", "org": "EPFL", "period": "May 2017 – Sep 2017" },
+        { "role": "Research Assistant, Chemical Sensors Laboratory", "org": "IIT Kanpur", "period": "Dec 2015 – May 2017" },
+        { "role": "Project Associate, Rural Technology Action Group", "org": "IIT Kanpur", "period": "Feb 2016 – Apr 2016" },
+        { "role": "Summer Research Intern", "org": "IIT Kanpur", "period": "May 2015 – Jul 2015" }
+      ]
+    },
+    "Siddhant Saurabh": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Graviton Research Capital", "Digital Quotient"],
+      "eduDetail": ["B.Tech, Computer Science and Engineering · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder and CTO", "org": "Zupee", "period": "Sep 2018 – Present" },
+        { "role": "Software Engineer", "org": "Graviton Research Capital", "period": "Jun 2016 – Sep 2018" },
+        { "role": "Software Engineer", "org": "Digital Quotient", "period": "May 2014 – Jul 2014" }
+      ]
+    },
+    "Abhinav Airan": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Nu10", "Dayanand Medical College & Hospital", "IIT Ropar"],
+      "eduDetail": ["Dual Degree, Physics and Bioengineering · 2016–2021 · IIT Kanpur"],
+      "experience": [
+        { "role": "AVP, AI Product Management", "org": "Nu10", "period": "Jul 2025 – Present" },
+        { "role": "CEO", "org": "Magnimus", "period": "Jun 2023 – Jul 2025" },
+        { "role": "Co-Founder & Product Architect", "org": "Magnimus", "period": "Jan 2022 – Jun 2023" },
+        { "role": "Research Consultant", "org": "Dayanand Medical College & Hospital", "period": "Jan 2023 – Jun 2023" },
+        { "role": "Product Engineer", "org": "IIT Ropar, Medical Devices Laboratory", "period": "Jul 2021 – Dec 2021" },
+        { "role": "Masters Research", "org": "IIT Kanpur, Laboratory of Neural Systems", "period": "Dec 2019 – Dec 2021" }
+      ]
+    },
+    "Ishendra Agarwal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Guild Capital", "Boston Consulting Group", "Twigly Foods", "HidnChat"],
+      "eduDetail": [
+        "M.Tech, Electrical, Electronics and Communications Engineering · 2015–2016 · IIT Kanpur",
+        "B.Tech, Electrical, Electronics and Communications Engineering · 2011–2015 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder", "org": "GIVA", "period": "Apr 2019 – Present" },
+        { "role": "Investment Professional", "org": "Guild Capital", "period": "Nov 2018 – Apr 2019" },
+        { "role": "Associate", "org": "Boston Consulting Group", "period": "Sep 2016 – Oct 2018" },
+        { "role": "Freelance Consultant", "org": "Twigly Foods", "period": "Jun 2016 – Aug 2016" },
+        { "role": "Co-founder", "org": "HidnChat", "period": "Jun 2014 – Dec 2015" }
+      ]
+    },
+    "Siddhant Manocha": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Wordsworth AI", "ZIVE", "Google"],
+      "eduDetail": ["B.Tech, Computer Science and Engineering · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Applied AI Engineer", "org": "Wordsworth AI", "period": "Jan 2024 – Mar 2026" },
+        { "role": "Independent Consultant", "org": "Self-employed", "period": "Jul 2023 – Dec 2023" },
+        { "role": "Co-Founder", "org": "ZIVE", "period": "Aug 2021 – Feb 2023" },
+        { "role": "Senior Software Engineer", "org": "Google", "period": "May 2018 – Jul 2021" },
+        { "role": "Software Engineer", "org": "Google", "period": "Jul 2016 – May 2018" }
+      ]
+    },
+    "Akashjyoti Das": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Bombay Shaving Company", "FoodioTech", "PDS International", "Funngage"],
+      "eduDetail": ["B.Tech, Mechanical Engineering · 2016–2020 · IIT Kanpur"],
+      "experience": [
+        { "role": "Growth Head, D2C", "org": "Pee Safe", "period": "Apr 2026 – Present" },
+        { "role": "Senior Growth Manager, Trimmers", "org": "Bombay Shaving Company", "period": "Jan 2026 – Apr 2026" },
+        { "role": "Manager, Trimmer Category", "org": "Bombay Shaving Company", "period": "May 2024 – Jan 2026" },
+        { "role": "Founder", "org": "FoodioTech", "period": "May 2020 – Dec 2023" },
+        { "role": "Marketing and GTM", "org": "PDS International", "period": "May 2019 – Jul 2019" },
+        { "role": "Marketing Strategy Intern", "org": "Funngage", "period": "Dec 2018 – Feb 2019" }
+      ]
+    },
+    "Rama Krishna": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Techkriti IIT Kanpur", "Team Pushpak"],
+      "eduDetail": [
+        "PhD, Designing and development of hybrid UAS · Jul 2019 – Apr 2022 · IIT Kanpur",
+        "M.Tech, Designing of UAS · 2018–2019 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Co-Founder & CEO", "org": "EndureAir Systems", "period": "Aug 2019 – Present" },
+        { "role": "Head Events", "org": "Techkriti, IIT Kanpur", "period": "May 2017 – May 2018" },
+        { "role": "Event Manager for Takeoff", "org": "Techkriti, IIT Kanpur", "period": "Jan 2017 – Apr 2017" },
+        { "role": "Team member", "org": "Team Pushpak, Aeromodelling Club, IIT Kanpur", "period": "Jan 2015 – Mar 2017" }
+      ]
+    },
+    "Chirag Jain": {
+      "education": ["IIT Kanpur", "IIT Patna"],
+      "pastCompanies": ["IIT Bombay"],
+      "eduDetail": [
+        "MS(R), Aerospace Engineering · 2018–2020 · IIT Kanpur",
+        "B.Tech, Mechanical Engineering · 2013–2017 · IIT Patna"
+      ],
+      "experience": [
+        { "role": "Co-Founder and CTO", "org": "EndureAir Systems", "period": "Jun 2019 – Present" },
+        { "role": "Research Intern", "org": "IIT Bombay", "period": "May 2016 – Jul 2016" },
+        { "role": "Coordinator, Media and Public Relations", "org": "IIT Patna", "period": "Aug 2015 – Jan 2016" }
+      ]
+    },
+    "Varun Khare": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["OpenMined", "UC Berkeley", "Max Planck Institute for Brain Research", "NUS"],
+      "eduDetail": ["B.Tech, Computer Science · 2015–2019 · IIT Kanpur"],
+      "experience": [
+        { "role": "CEO & Co-Founder", "org": "NimbleEdge", "period": "Mar 2021 – Present" },
+        { "role": "Federated Learning Lead", "org": "OpenMined", "period": "Nov 2020 – Dec 2021" },
+        { "role": "Core Developer", "org": "OpenMined", "period": "Jan 2020 – Nov 2020" },
+        { "role": "Visiting Research Scholar", "org": "UC Berkeley", "period": "Jun 2020 – Dec 2020" },
+        { "role": "Visiting Research Scholar", "org": "Max Planck Institute for Brain Research", "period": "Aug 2019 – Mar 2020" },
+        { "role": "Visiting Research Scholar", "org": "NUS", "period": "May 2018 – Jul 2018" }
+      ]
+    },
+    "Ayush Bansal": {
+      "education": ["IIT Kanpur", "UIUC"],
+      "pastCompanies": ["IBM", "OpenMined", "Tower Research Capital"],
+      "eduDetail": [
+        "PhD, Computer Science · 2024–2029 · UIUC",
+        "B.Tech, Computer Science · 2016–2020 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Graduate Research Assistant", "org": "UIUC", "period": "Aug 2024 – Present" },
+        { "role": "Research Intern", "org": "IBM", "period": "May 2026 – Aug 2026" },
+        { "role": "Co-founder & CTO", "org": "NimbleEdge", "period": "Mar 2021 – Feb 2024" },
+        { "role": "Core Developer", "org": "OpenMined", "period": "Mar 2021 – Oct 2022" },
+        { "role": "Low Latency Software Developer", "org": "Tower Research Capital", "period": "Jul 2020 – Mar 2021" }
+      ]
+    },
+    "Subrata Khan": {
+      "education": ["IIT Kanpur", "Mohanlal Sukhadia University", "University of Calcutta"],
+      "pastCompanies": ["DOLAT Capital Market", "University of Calcutta", "IISER Kolkata", "Physical Research Laboratory"],
+      "eduDetail": [
+        "PhD, Elementary Particle Physics · 2007–2013 · Mohanlal Sukhadia University",
+        "MSc, Physics · 2004–2006 · IIT Kanpur",
+        "BSc, Physics · 2001–2004 · University of Calcutta"
+      ],
+      "experience": [
+        { "role": "Director", "org": "FusionQuant", "period": "Jul 2022 – Present" },
+        { "role": "Quantitative Research Analyst", "org": "DOLAT Capital Market", "period": "Apr 2017 – Oct 2021" },
+        { "role": "D. S. Kothari Post Doctoral Fellow", "org": "University of Calcutta", "period": "Feb 2016 – Mar 2017" },
+        { "role": "Post Doctoral Fellow", "org": "IISER Kolkata", "period": "Apr 2015 – Jan 2016" },
+        { "role": "Post Doctoral Fellow to Junior Research Fellow", "org": "Physical Research Laboratory", "period": "Aug 2007 – Apr 2015" }
+      ]
+    },
+    "Ravi Challu": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["PARC Technology Research Labs", "Uberics Business Solutions"],
+      "eduDetail": ["B.Tech, Electrical and Electronics Engineering · IIT Kanpur"],
+      "experience": [
+        { "role": "Managing Partner", "org": "WiseOwl Consulting", "period": "Mar 2023 – Present" },
+        { "role": "Chairman", "org": "BCIC Startup Hub", "period": "Oct 2022 – Present" },
+        { "role": "Founder", "org": "BulletproofYourStartup.com", "period": "Jul 2016 – Present" },
+        { "role": "CEO", "org": "PARC Technology Research Labs", "period": "Jun 2015 – Jun 2016" },
+        { "role": "CEO", "org": "Uberics Business Solutions", "period": "Jul 2013 – Jun 2015" }
+      ]
+    },
+    "Manish Dindor": {
+      "education": ["IIT Kanpur"],
+      "eduDetail": ["B.Tech, Aerospace Engineering · 2015–2021 · IIT Kanpur"],
+      "experience": [
+        { "role": "Chief Executive Officer", "org": "Kazoom Travel", "period": "Feb 2021 – Present" },
+        { "role": "Founder", "org": "Kazoom Travel", "period": "2021 – Present" }
+      ]
+    },
+    "Ankit Gera": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Progcap", "Paytm", "Google"],
+      "eduDetail": ["Bachelor's degree · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Securis Finance", "period": "Mar 2025 – Present" },
+        { "role": "Co-Founder", "org": "Junio", "period": "Oct 2020 – Present" },
+        { "role": "Chief Growth Officer", "org": "Progcap", "period": "Oct 2019 – Oct 2020" },
+        { "role": "Head of User Growth", "org": "Paytm", "period": "Feb 2015 – Aug 2019" },
+        { "role": "Business Analyst, YouTube", "org": "Google", "period": "Jun 2011 – Jan 2015" }
+      ]
+    },
+    "Mayank Varshney": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Shop101", "Toppr"],
+      "eduDetail": ["B.Tech, Aerospace Engineering · 2014–2018 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Blitz (previously Grow Simplee)", "period": "Oct 2020 – Present" },
+        { "role": "Head of Logistics, Growth PM, International Supply, Business Analyst", "org": "Shop101", "period": "Apr 2019 – Sep 2020" },
+        { "role": "Business Analyst", "org": "Toppr", "period": "Jun 2018 – Mar 2019" }
+      ]
+    },
+    "Yash Sharma": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["ShareChat", "PwC"],
+      "eduDetail": ["B.Tech, Mechanical Engineering · 2014–2018 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Blitz (previously Grow Simplee)", "period": "Aug 2020 – Present" },
+        { "role": "Product Lead, Business Solutions Manager", "org": "ShareChat", "period": "Sep 2019 – Dec 2020" },
+        { "role": "Consultant", "org": "PwC Strategy&", "period": "May 2019 – Sep 2019" },
+        { "role": "Associate", "org": "PwC India", "period": "Jul 2018 – May 2019" }
+      ]
+    },
+    "Subodh Gupta": {
+      "education": ["IIM Lucknow", "IIT Kanpur"],
+      "pastCompanies": ["Investec", "Motilal Oswal Advisors", "Rabo", "Lazard India"],
+      "eduDetail": [
+        "IIM Lucknow · 1997–1999",
+        "B.Tech, Mechanical Engineering · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder & CEO", "org": "ReLiva Physiotherapy & Rehab", "period": "Jun 2014 – Present" },
+        { "role": "Director, Investment Banking", "org": "Investec", "period": "Dec 2011 – Jun 2014" },
+        { "role": "Director", "org": "Motilal Oswal Advisors", "period": "May 2006 – Jan 2012" },
+        { "role": "Associate Director", "org": "Rabo", "period": "Jun 2003 – Apr 2006" },
+        { "role": "Associate", "org": "Lazard India", "period": "Jun 2000 – May 2003" }
+      ]
+    },
+    "Siddharth Sikka": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Urban Company", "Pods", "Schlumberger"],
+      "eduDetail": ["Integrated B.Tech-M.Tech, Chemical Engineering · 2008–2013 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Battery Smart", "period": "Nov 2019 – Present" },
+        { "role": "Associate Director", "org": "Consulting Firm", "period": "Aug 2016 – Jul 2019" },
+        { "role": "General Manager", "org": "Urban Company", "period": "May 2016 – Aug 2016" },
+        { "role": "Co-Founder", "org": "Pods (TakePods.com)", "period": "Jan 2015 – Feb 2016" },
+        { "role": "Field Engineer", "org": "Schlumberger", "period": "May 2014 – Dec 2014" }
+      ]
+    },
+    "Utkarsh Bagri": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Apna Mart", "Zomato", "Pariksha"],
+      "eduDetail": ["B.Tech, Chemical Engineering · 2011–2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Building True Machines", "org": "True Machines", "period": "Jun 2026 – Present" },
+        { "role": "Built Quick Commerce", "org": "Apna Mart", "period": "Aug 2023 – May 2026" },
+        { "role": "Generalist", "org": "Zomato", "period": "Apr 2023 – Aug 2023" },
+        { "role": "Founder", "org": "Pariksha", "period": "Sep 2020 – Mar 2023" },
+        { "role": "Founder & CEO", "org": "Pariksha", "period": "Jun 2015 – Sep 2020" }
+      ]
+    },
+    "Chinmay Nema": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["TERN Group", "ApnaMart", "Zecko"],
+      "eduDetail": ["B.Tech, Material Sciences and Engineering · 2011–2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Director, Operations & Strategy", "org": "Leap 300", "period": "Sep 2024 – Present" },
+        { "role": "Consultant", "org": "TERN Group", "period": "Mar 2024 – Jul 2024" },
+        { "role": "Org Culture consulting (Passion Project)", "org": "culture eats", "period": "Jun 2023 – Dec 2023" },
+        { "role": "Consultant", "org": "ApnaMart", "period": "Apr 2023 – Sep 2023" },
+        { "role": "Co-Founder", "org": "Zecko", "period": "Oct 2021 – Feb 2023" }
+      ]
+    },
+    "Deepak Choudhary": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Murf AI", "Pariksha", "Times Internet"],
+      "eduDetail": ["B.Tech, Computer Science · 2011–2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Group Head AI & Engineering", "org": "Interact Group", "period": "Aug 2026 – Present" },
+        { "role": "Artificial Intelligence Consultant", "org": "Stealth AI Startups", "period": "Mar 2025 – Jul 2026" },
+        { "role": "Director of Engineering", "org": "Murf AI", "period": "Jun 2023 – Feb 2025" },
+        { "role": "Co-Founder & CTO", "org": "Pariksha", "period": "Jul 2015 – May 2023" },
+        { "role": "Intern", "org": "Times Internet", "period": "May 2014 – Jul 2014" }
+      ]
+    },
+    "Vineet Saxena": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["IndusDiva", "HIGHTABLE", "Solé Solé"],
+      "eduDetail": ["B.Tech, Mechanical Engineering · IIT Kanpur"],
+      "experience": [
+        { "role": "Board Member and Investor", "org": "Solé Solé", "period": "Jun 2026 – Present" },
+        { "role": "Founder", "org": "Stealth Startup", "period": "Apr 2026 – Present" },
+        { "role": "Advisor, BFSI & Consumer Industry", "org": "HIGHTABLE", "period": "Jun 2025 – Present" },
+        { "role": "Co-Founder", "org": "CARD91", "period": "Jan 2020 – Apr 2026" },
+        { "role": "CEO and Founder", "org": "IndusDiva", "period": "Jun 2011 – Sep 2020" }
+      ]
+    },
+    "Ajay Pandey": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Locus.sh", "Marrily", "badhai.in", "Tricom India"],
+      "eduDetail": ["Masters · 1996–2001 · IIT Kanpur"],
+      "experience": [
+        { "role": "CEO & Founder", "org": "CARD91", "period": "Jun 2020 – Present" },
+        { "role": "Vice President Sales", "org": "Locus.sh", "period": "Apr 2018 – Aug 2018" },
+        { "role": "Founder", "org": "Marrily", "period": "Aug 2015 – Jan 2018" },
+        { "role": "Founder", "org": "badhai.in", "period": "Nov 2011 – Jul 2015" },
+        { "role": "AVP & Head Emerging Technologies", "org": "Tricom India Limited", "period": "Apr 2010 – Nov 2011" }
+      ]
+    },
+    "Koustav Dey": {
+      "education": ["IIT Kanpur", "IIM Bangalore"],
+      "pastCompanies": ["Matrix Partners", "McKinsey & Company", "Morgan Stanley"],
+      "eduDetail": [
+        "Post Graduate Programme in Management · 2015–2017 · IIM Bangalore",
+        "B.Tech, Electrical Engineering · 2009–2013 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Co-founder", "org": "Jodo", "period": "Jan 2020 – Present" },
+        { "role": "VC", "org": "Matrix Partners", "period": "May 2017 – May 2019" },
+        { "role": "Summer Associate", "org": "McKinsey & Company", "period": "Apr 2016 – May 2016" },
+        { "role": "Co-Founder", "org": "Venture Capital (VC) Society, IIM Bangalore", "period": "Jul 2015 – Apr 2016" },
+        { "role": "Quantitative Analyst", "org": "Morgan Stanley", "period": "Jul 2013 – Jul 2015" }
+      ]
+    },
+    "Sailesh Ramayanam": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Adobe", "Intel", "The 10x Academy"],
+      "eduDetail": ["B.Tech–M.Tech Dual Degree, Computer Engineering · 2008–2013 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder, CTO", "org": "The 10x Academy", "period": "Nov 2021 – Present" },
+        { "role": "Engineering Manager", "org": "Adobe", "period": "Feb 2021 – Nov 2021" },
+        { "role": "Computer Scientist 2", "org": "Adobe", "period": "Feb 2019 – Jan 2021" },
+        { "role": "Computer Scientist 1", "org": "Adobe", "period": "Dec 2016 – Jan 2019" },
+        { "role": "System Validation Engineer", "org": "Intel Corporation", "period": "Jul 2013 – Nov 2016" },
+        { "role": "Tutor (Introduction to Computing)", "org": "IIT Kanpur", "period": "Jul 2012 – May 2013" }
+      ]
+    },
+    "Ramakant Sharma": {
+      "education": ["IIT Kanpur", "Indian School of Business"],
+      "pastCompanies": ["Jungle Ventures", "Violetbag.com", "Myntra", "Zapak Digital Entertainment"],
+      "eduDetail": [
+        "MBA · 2011–2012 · Indian School of Business",
+        "B.Tech · 1998–2002 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder and CEO", "org": "Livspace", "period": "Feb 2025 – Present" },
+        { "role": "Founder and COO", "org": "Livspace", "period": "Jul 2013 – Jan 2025" },
+        { "role": "Operating Partner", "org": "Jungle Ventures", "period": "Apr 2013 – Aug 2015" },
+        { "role": "Co-Founder", "org": "Violetbag.com", "period": "Jun 2012 – Jun 2013" },
+        { "role": "VP Engineering", "org": "Myntra", "period": "Dec 2008 – Apr 2011" },
+        { "role": "Engineering Manager", "org": "Zapak Digital Entertainment", "period": "Sep 2007 – Dec 2008" }
+      ]
+    },
+    "Chetan Dalal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["ShareChat", "Memer", "Goldman Sachs", "Nexus Venture Partners"],
+      "eduDetail": ["B.Tech, Computer Science and Engineering · 2011–2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Weekday", "period": "Sep 2020 – Present" },
+        { "role": "Product Manager 2", "org": "ShareChat", "period": "Feb 2020 – Jul 2020" },
+        { "role": "Co-Founder", "org": "Memer", "period": "Apr 2018 – Jul 2020" },
+        { "role": "Quantitative Strategist", "org": "Goldman Sachs", "period": "Jan 2017 – Mar 2018" },
+        { "role": "Investment Analyst", "org": "Nexus Venture Partners", "period": "Jun 2015 – Sep 2016" }
+      ]
+    },
+    "Srijan Jain": {
+      "education": ["IIIT Delhi", "Netaji Subhas Institute of Technology"],
+      "pastCompanies": ["Respct", "3one4 Capital", "MathWorks", "Devfolio"],
+      "eduDetail": [
+        "B.Tech, Computer Science & Design · IIIT Delhi",
+        "Winter School, High Performance Computing · IIT Kanpur",
+        "B.Tech (incomplete), Instrumentation and Control · Netaji Subhas Institute of Technology"
+      ],
+      "experience": [
+        { "role": "Founder & CEO", "org": "DexyAI", "period": "Dec 2023 – Mar 2026" },
+        { "role": "Co-Founder", "org": "Respct (Tach 22)", "period": "Dec 2021 – Dec 2023" },
+        { "role": "Investments Team", "org": "3one4 Capital", "period": "Aug 2021 – Feb 2022" },
+        { "role": "Software Engineer Intern", "org": "MathWorks", "period": "May 2021 – Jul 2021" },
+        { "role": "Build India Fellow", "org": "Devfolio", "period": "Feb 2021 – Jul 2021" }
+      ]
+    },
+    "Akshat Anand": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["LLUMO AI", "Instaminutes", "MatSci AI", "Citi"],
+      "eduDetail": ["B.Tech, Computer Science · 2014–2018 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Irame", "period": "Jul 2026 – Present" },
+        { "role": "Co-Founder", "org": "LLUMO AI", "period": "Sep 2023 – May 2026" },
+        { "role": "Co-Founder", "org": "Instaminutes", "period": "Mar 2021 – Apr 2023" },
+        { "role": "Co-Founder", "org": "MatSci AI", "period": "Jun 2019 – Jan 2021" },
+        { "role": "Analyst (Investment and Trading)", "org": "Citi", "period": "Sep 2018 – Dec 2018" }
+      ]
+    },
+    "Abhishek Goyal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["UrbanTouch.com", "Accel Partners", "3i Infotech", "Amazon"],
+      "eduDetail": ["B.Tech, Computer Science · 1998–2002 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Tracxn", "period": "May 2013 – Present" },
+        { "role": "Founder & CEO", "org": "UrbanTouch.com", "period": "Jan 2011 – Mar 2013" },
+        { "role": "Associate", "org": "Accel Partners", "period": "Jan 2008 – Dec 2010" },
+        { "role": "Head of Technology, IISG", "org": "3i Infotech", "period": "Feb 2007 – Dec 2007" },
+        { "role": "Software Developer", "org": "Amazon", "period": "Feb 2006 – Feb 2007" }
+      ]
+    },
+    "Guddu Kumar": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Epic", "DawaiBox"],
+      "eduDetail": [
+        "Master's, Computer Science · 2014–2015 · IIT Kanpur",
+        "Bachelor's, Computer Science · 2010–2014 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Co-Founder", "org": "CampusHaat Solutions", "period": "Nov 2017 – Present" },
+        { "role": "Full Stack Developer", "org": "Epic", "period": "Oct 2016 – Oct 2017" },
+        { "role": "Software Developer", "org": "DawaiBox", "period": "Apr 2016 – Oct 2016" },
+        { "role": "Research Assistant", "org": "IIT Kanpur", "period": "Sep 2015 – Mar 2016" }
+      ]
+    },
+    "Pallav Pandey": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Elara Group", "FastFox.com"],
+      "eduDetail": ["B.Tech, Electrical Engineering · 1996–2000 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder and CEO", "org": "Uolo", "period": "Jan 2020 – Present" },
+        { "role": "Co-Founder", "org": "Lumo (Stealth)", "period": "Jan 2026 – Present" },
+        { "role": "Investor, Mentor, Board Positions", "org": "Various Companies", "period": "May 2013 – Present" },
+        { "role": "Chief Product Officer", "org": "Elara Group (Housing, PropTiger & Makaan)", "period": "Apr 2019 – Dec 2019" },
+        { "role": "Co-founder and CEO (Acquired by Elara)", "org": "FastFox.com", "period": "Nov 2014 – Mar 2019" }
+      ]
+    },
+    "Krishnraj Singh G.": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Kyushu Institute of Technology"],
+      "eduDetail": ["B.Tech, Aerospace Engineering with second major in Electrical Engineering · 2013–2018 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder and CTO", "org": "CDSpace", "period": "May 2018 – Present" },
+        { "role": "Research Intern", "org": "Kyushu Institute of Technology", "period": "May 2017 – Jul 2017" }
+      ]
+    },
+    "Hardik Bansal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["GatherGov", "FRND", "WorldQuant", "University of Maryland", "NUS"],
+      "eduDetail": ["B.Tech, Computer Science and Engineering · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Chief Technology Officer", "org": "GatherGov", "period": "Nov 2025 – Present" },
+        { "role": "Head of Engineering", "org": "GatherGov", "period": "May 2025 – Oct 2025" },
+        { "role": "CTO, Co-Founder", "org": "FRND", "period": "Apr 2019 – Dec 2023" },
+        { "role": "Senior Quantitative Researcher", "org": "WorldQuant", "period": "Jan 2018 – Sep 2018" },
+        { "role": "Quantitative Researcher", "org": "WorldQuant", "period": "Jul 2016 – Dec 2017" },
+        { "role": "Summer Research Intern", "org": "University of Maryland", "period": "May 2015 – Jul 2015" },
+        { "role": "Research Intern", "org": "NUS", "period": "May 2014 – Jul 2014" }
+      ]
+    },
+    "Harshvardhan Chhangani": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Paytm", "Loylty Rewardz", "Transocean"],
+      "eduDetail": ["B.Tech, Electrical Engineering · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder and CPO", "org": "FRND", "period": "Apr 2019 – Present" },
+        { "role": "Product Manager - Senior Associate", "org": "Paytm", "period": "Jan 2018 – Sep 2018" },
+        { "role": "Associate Product Manager", "org": "Loylty Rewardz", "period": "Jul 2016 – Dec 2017" },
+        { "role": "Summer Intern", "org": "Transocean", "period": "May 2015 – Jul 2015" }
+      ]
+    },
+    "K. Sri Harsha": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["IIT Kanpur"],
+      "eduDetail": ["Bachelor's and Master's, Civil Engineering (Hydrology and Water Resource Management) · 2008–2014 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder & MD", "org": "Kritsnam Technologies", "period": "Nov 2015 – Present" },
+        { "role": "Senior Project Associate", "org": "IIT Kanpur", "period": "Jun 2015 – Feb 2017" }
+      ]
+    },
+    "Amit Singh Chauhan": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["IIT Kanpur"],
+      "eduDetail": [
+        "Research Doctorate, Environmental Toxicology · 2010–2015 · IIT Kanpur",
+        "M.Tech, Environmental Engineering and Management · 2007–2009 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder", "org": "Aarush Eco Tech Private Limited", "period": "Jan 2024 – Present" },
+        { "role": "Director", "org": "Aarush Eco Tech", "period": "Jan 2024 – Present" },
+        { "role": "Senior Research Fellow", "org": "IIT Kanpur", "period": "Feb 2010 – Jun 2016" },
+        { "role": "Project Research Assistant", "org": "IIT Kanpur", "period": "Jul 2009 – Sep 2009" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Aug 2007 – Apr 2009" }
+      ]
+    },
+    "Ryan Pal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Gartner", "VivaVideo", "BlissU Wellness"],
+      "eduDetail": ["B.Tech, Mechanical Engineering, Industrial and Management Engineering · 2013–2017 · IIT Kanpur"],
+      "experience": [
+        { "role": "Game Developer", "org": "Artisanal Games Co.", "period": "Dec 2023 – Present" },
+        { "role": "Founder | Game Developer", "org": "Wilderness: Play 2 Earn", "period": "Nov 2021 – Present" },
+        { "role": "Co-Founder", "org": "BlissU Wellness", "period": "Sep 2020 – Sep 2021" },
+        { "role": "Business Analyst", "org": "Gartner", "period": "Oct 2019 – Sep 2021" },
+        { "role": "Community Operations Manager", "org": "VivaVideo", "period": "Jul 2018 – Sep 2019" }
+      ]
+    },
+    "Neha Singh": {
+      "education": ["University of Strathclyde", "IIT Kanpur"],
+      "pastCompanies": ["Citi", "Wizz IT", "DesignonSite", "Techkriti IIT Kanpur"],
+      "eduDetail": [
+        "Doctor of Philosophy - PhD, Artificial Intelligence · Oct 2024 – Present · University of Strathclyde",
+        "Master of Science - MS, Business Analysis and Consulting · Sep 2023 – Sep 2024 · University of Strathclyde"
+      ],
+      "experience": [
+        { "role": "Chief Executive Officer", "org": "Wilderness P2E", "period": "May 2022 – Aug 2023" },
+        { "role": "Co-Founder", "org": "Wilderness P2E", "period": "Feb 2022 – Jun 2022" },
+        { "role": "Analyst", "org": "Citi", "period": "Jul 2018 – Oct 2021" },
+        { "role": "Digital Marketing Manager", "org": "Wizz IT", "period": "Jul 2017 – Aug 2017" },
+        { "role": "Digital Marketing Executive", "org": "DesignonSite", "period": "Jan 2017 – Jul 2017" },
+        { "role": "Coordinator of International Relations", "org": "Techkriti, IIT Kanpur", "period": "Oct 2016 – Apr 2017" }
+      ]
+    },
+    "Tutor Swar": {
+      "education": ["Delhi School of Economics", "University of Chicago Booth School of Business"],
+      "pastCompanies": ["Chegg", "Deloitte", "Inductive Quotient Analytics"],
+      "eduDetail": [
+        "Master's degree, Economics · 2018–2020 · Delhi School of Economics",
+        "MBA, Business Administration and Management, General · 2013–2015 · University of Chicago Booth School of Business"
+      ],
+      "experience": [
+        { "role": "Founder", "org": "GPA Saver", "period": "Nov 2020 – Present" },
+        { "role": "Private Tutor", "org": "Chegg Inc.", "period": "Sep 2018 – Nov 2020" },
+        { "role": "Senior Associate", "org": "Deloitte", "period": "Apr 2015 – Sep 2018" },
+        { "role": "Data Scientist", "org": "Inductive Quotient Analytics India Pvt Ltd", "period": "Jun 2011 – Jul 2013" }
+      ]
+    },
+    "Abhishek Ranjan": {
+      "education": ["IIT Kanpur", "Northwestern University"],
+      "pastCompanies": ["BigZetta Systems", "Mentor Graphics", "Calypto Design Systems", "Xilinx"],
+      "eduDetail": [
+        "MS, Computer Engineering, VLSI CAD · 1998–1999 · Northwestern University",
+        "B.Tech, Electrical Engineering · 1993–1997 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder", "org": "Zettabolt Technologies", "period": "Jul 2021 – Present" },
+        { "role": "Co-Founder", "org": "BigZetta Systems", "period": "May 2018 – Jun 2021" },
+        { "role": "Director of Engineering", "org": "Mentor Graphics", "period": "Oct 2015 – May 2018" },
+        { "role": "Senior Engineering Director", "org": "Calypto Design Systems", "period": "Apr 2012 – Sep 2015" },
+        { "role": "Engineering Director", "org": "Calypto Design Systems", "period": "Jun 2005 – Apr 2012" },
+        { "role": "Staff Engineer", "org": "Xilinx Inc.", "period": "Jun 2004 – Jun 2005" }
+      ]
+    },
+    "Deepak Lunawat": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["ICICI Lombard", "MAGIC9 Media & Analytics", "IIM Lucknow"],
+      "eduDetail": ["B.Tech, Civil Engineering · 2015–2019 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder", "org": "JnA Industries", "period": "Jan 2021 – Present" },
+        { "role": "Manager", "org": "ICICI Lombard", "period": "Jul 2019 – Jan 2021" },
+        { "role": "Data Analyst (Summer Intern)", "org": "MAGIC9 Media & Analytics Private Limited", "period": "May 2018 – Jul 2018" },
+        { "role": "Data Science Trainee (Winter Intern)", "org": "IIM Lucknow", "period": "Dec 2017 – Jan 2018" }
+      ]
+    },
+    "Amit Saharan": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Prepleaf", "VMock", "Fuzzy Logix", "Techkriti IIT Kanpur"],
+      "eduDetail": ["B.Tech, Mechanical Engineering · 2013–2017 · IIT Kanpur"],
+      "experience": [
+        { "role": "Vice President of Technology", "org": "Masai", "period": "Jul 2026 – Present" },
+        { "role": "Director of Technology", "org": "Masai", "period": "Dec 2021 – Present" },
+        { "role": "Co-Founder & CTO", "org": "Prepleaf", "period": "Jun 2019 – Dec 2021" },
+        { "role": "Software Developer", "org": "VMock", "period": "Jun 2017 – May 2019" },
+        { "role": "Summer Internship", "org": "Fuzzy Logix", "period": "May 2016 – Jul 2016" },
+        { "role": "Head Web", "org": "Techkriti, IIT Kanpur", "period": "May 2015 – Mar 2016" }
+      ]
+    },
+    "Vikram Singh": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Zomato"],
+      "eduDetail": ["B.Tech · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder & CEO", "org": "TechEagle Innovations Pvt. Ltd.", "period": "Jul 2015 – Present" },
+        { "role": "AVP", "org": "Zomato", "period": "Nov 2018 – Apr 2020" }
+      ]
+    },
+    "Dhruv Anand": {
+      "education": ["IIT Kanpur", "Carnegie Mellon University"],
+      "pastCompanies": ["Google", "Facebook", "Carnegie Mellon University"],
+      "eduDetail": [
+        "Master of Science (MS), Computer Science · 2015–2016 · Carnegie Mellon University",
+        "B.Tech, Computer Science · Jul 2011 – May 2015 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder/CEO", "org": "AI Northstar Tech", "period": "Jan 2022 – Present" },
+        { "role": "Software Engineer", "org": "Google", "period": "Feb 2021 – Dec 2021" },
+        { "role": "Software Engineer", "org": "Facebook", "period": "Feb 2017 – Feb 2021" },
+        { "role": "Research Assistant", "org": "Carnegie Mellon University", "period": "Aug 2016 – Dec 2016" },
+        { "role": "Software Engineering Intern", "org": "Facebook", "period": "May 2016 – Aug 2016" }
+      ]
+    },
+    "Niladri Paul": {
+      "education": ["IIT Kanpur", "IUCAA"],
+      "pastCompanies": ["IUCAA"],
+      "eduDetail": [
+        "PhD, Astrophysics · 2014–2019 · IUCAA",
+        "Master's degree, Physics · 2012–2014 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Founder", "org": "BraKetLab", "period": "Jan 2019 – Present" },
+        { "role": "Research Scholar", "org": "IUCAA, Pune", "period": "Jul 2014 – Jun 2020" }
+      ]
+    },
+    "Shiv Bhushan Tripathi": {
+      "education": ["IIT Kanpur", "National Institute of Technology Durgapur"],
+      "pastCompanies": ["Deqode", "NIT Durgapur"],
+      "eduDetail": [
+        "PhD, Computer Science · 2020–Present · IIT Kanpur",
+        "B.Tech · 2013–2017 · National Institute of Technology Durgapur"
+      ],
+      "experience": [
+        { "role": "PhD", "org": "IIT Kanpur", "period": "Jan 2020 – Present" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Jan 2025 – Oct 2025" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Aug 2023 – Dec 2024" },
+        { "role": "Tutor", "org": "IIT Kanpur", "period": "Nov 2022 – Jul 2023" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Aug 2022 – Oct 2022" },
+        { "role": "Tutor", "org": "IIT Kanpur", "period": "Mar 2022 – Jun 2022" },
+        { "role": "Graduate Teaching Assistant", "org": "IIT Kanpur", "period": "Jan 2022 – Mar 2022" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Aug 2021 – Dec 2021" },
+        { "role": "Graduate Teaching Assistant", "org": "IIT Kanpur", "period": "Jan 2021 – May 2021" },
+        { "role": "Teaching Assistant", "org": "IIT Kanpur", "period": "Sep 2020 – Dec 2020" },
+        { "role": "Software Engineer", "org": "Deqode", "period": "Jun 2017 – Jun 2017" },
+        { "role": "Undergraduate Student Researcher", "org": "NIT Durgapur", "period": "Jan 2015 – Oct 2016" }
+      ]
+    },
+    "Nimish Sharma": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Delhivery", "Aurora Integrated Systems", "Etihad Airways"],
+      "eduDetail": ["Bachelor's Degree, Aerospace Engineering · 2002–2006 · IIT Kanpur"],
+      "experience": [
+        { "role": "Non Executive Board Member", "org": "Workex", "period": "Oct 2023 – Present" },
+        { "role": "CEO and Co-Founder", "org": "Workex", "period": "Apr 2017 – Sep 2023" },
+        { "role": "Senior Director", "org": "Delhivery", "period": "Jun 2015 – Apr 2017" },
+        { "role": "Co-Founder and Managing Director", "org": "Aurora Integrated Systems", "period": "Nov 2006 – Mar 2015" },
+        { "role": "Yield Management Analyst", "org": "Etihad Airways", "period": "May 2006 – Jul 2006" }
+      ]
+    },
+    "Hari Shankar": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["BuzzOnEarth", "Engineers India Limited", "HDFC Bank"],
+      "eduDetail": ["Bachelor's Degree, Civil Engineering · IIT Kanpur"],
+      "experience": [
+        { "role": "Senior Consultant", "org": "IIT Kanpur", "period": "Jan 2026 – Present" },
+        { "role": "Co-Founder", "org": "Agnys Waste Management Private Limited", "period": "Dec 2018 – Present" },
+        { "role": "Program Director", "org": "BuzzOnEarth", "period": "Dec 2022 – Sep 2024" },
+        { "role": "Start-Up Innovation Grant", "org": "Engineers India Limited", "period": "Nov 2019 – Apr 2022" },
+        { "role": "Smart-Up Start-up CSR Grant", "org": "HDFC Bank", "period": "Feb 2020 – Aug 2021" }
+      ]
+    },
+    "Harshit Rathore": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Tata Motors", "IITK Motorsports"],
+      "eduDetail": ["Bachelor of Science (BS), Chemistry · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Noccarc", "period": "Apr 2017 – Present" },
+        { "role": "Summer Intern", "org": "Tata Motors", "period": "May 2015 – Jun 2015" },
+        { "role": "Technical Lead, BAJA SAE", "org": "IITK Motorsports", "period": "Mar 2014 – Mar 2015" }
+      ]
+    },
+    "Aman Singhal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["EXL", "Prezcription", "Grabhouse"],
+      "eduDetail": ["Bachelor of Technology (BTech), Materials Science and Engineering · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Co-Founder", "org": "Prepleaf", "period": "Mar 2019 – Present" },
+        { "role": "Co-Founder", "org": "Prepseed", "period": "Apr 2021 – Present" },
+        { "role": "Lead Assistance Manager", "org": "EXL", "period": "Apr 2017 – Mar 2019" },
+        { "role": "Manager, Operation and Strategy", "org": "Prezcription", "period": "Aug 2016 – Mar 2017" },
+        { "role": "Business Analyst", "org": "Grabhouse", "period": "Jun 2016 – Jul 2016" }
+      ]
+    },
+    "Aditya S.": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Vox Populi IIT Kanpur", "Antaragni IIT Kanpur", "Tryst IIT Delhi"],
+      "eduDetail": ["Bachelor's Degree, Electrical and Electronics Engineering · 2015–2019 · IIT Kanpur"],
+      "experience": [
+        { "role": "Student Nominee to Senate Library Committee", "org": "Students' Gymkhana, IIT Kanpur", "period": "Sep 2016 – Sep 2017" },
+        { "role": "Core Team Member", "org": "Vox Populi, IIT Kanpur", "period": "Jan 2016 – Aug 2017" },
+        { "role": "Event Coordinator, Model United Nation", "org": "Antaragni IIT Kanpur", "period": "May 2016 – Jun 2017" },
+        { "role": "Academic Mentor", "org": "Counselling Service, IIT Kanpur", "period": "Jan 2017 – Jan 2018" },
+        { "role": "Student Guide", "org": "Counselling Service, IIT Kanpur", "period": "May 2016 – May 2017" },
+        { "role": "Campus Ambassador", "org": "Tryst, IIT Delhi", "period": "2015 – 2016" }
+      ]
+    },
+    "Rashie Jain": {
+      "education": ["IIT Kanpur", "The Wharton School"],
+      "pastCompanies": ["Onco", "Johnson & Johnson Innovation JJDC", "Amgen", "Accel Partners"],
+      "eduDetail": [
+        "MBA, Healthcare Management, Entrepreneurial Management · 2014–2016 · The Wharton School",
+        "B.Tech, Biological Sciences and Bioengineering · 2005–2009 · IIT Kanpur"
+      ],
+      "experience": [
+        { "role": "Co-Founder, CEO", "org": "Marvix AI", "period": "Jan 2024 – Present" },
+        { "role": "Co-Founder and CEO", "org": "Onco", "period": "Jun 2016 – Dec 2024" },
+        { "role": "Venture Investments", "org": "Johnson & Johnson Innovation JJDC Inc", "period": "Jul 2015 – Aug 2015" },
+        { "role": "Business Development", "org": "Amgen", "period": "May 2015 – Jul 2015" },
+        { "role": "Summer Associate", "org": "Accel Partners", "period": "Apr 2014 – Jun 2014" }
+      ]
+    },
+    "Rushikesh Chaudhari": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Pi-Drones", "TechEagle Innovations", "SAE International"],
+      "eduDetail": ["B.Tech-M.Tech Dual Degree, Aerospace Engineering · 2012–2017 · IIT Kanpur"],
+      "experience": [
+        { "role": "System Integration Engineer", "org": "ideaForge", "period": "Jul 2024 – Present" },
+        { "role": "Founder & CEO", "org": "Pi-Drones", "period": "Jan 2018 – Mar 2024" },
+        { "role": "Nidhi Prayas Grantee", "org": "SciTech Park Pune", "period": "Apr 2022 – Sep 2023" },
+        { "role": "Incubatee", "org": "Startup Incubation and Innovation Centre (SIIC), IIT Kanpur", "period": "Aug 2019 – Jul 2022" },
+        { "role": "NTT Data IITK Innovation Fellow", "org": "NTT Data India", "period": "Nov 2019 – Oct 2020" },
+        { "role": "Co-Founder & Director", "org": "TechEagle Innovations Pvt. Ltd.", "period": "Jul 2015 – Jun 2018" },
+        { "role": "Team Captain, Team Pushpak", "org": "SAE International", "period": "Aug 2013 – Apr 2015" },
+        { "role": "Coordinator", "org": "Aeromodelling Club, IIT Kanpur", "period": "Mar 2014 – Mar 2015" }
+      ]
+    },
+    "Aman Singh Solanki": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Euro International School", "K12 Techno Services", "Kreo", "Everest Carbon"],
+      "eduDetail": ["Bachelor of Technology (BTech) · 2020–2024 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder", "org": "MovEazy", "period": "Aug 2026 – Present" },
+        { "role": "Head of Sales", "org": "Euro International School", "period": "Dec 2025 – Jul 2026" },
+        { "role": "Academic Manager", "org": "K12 Techno Services Pvt. Ltd.", "period": "Oct 2024 – Nov 2025" },
+        { "role": "Growth", "org": "Kreo", "period": "May 2024 – Sep 2024" },
+        { "role": "Product Management Intern", "org": "Everest Carbon", "period": "May 2023 – Jul 2023" }
+      ]
+    },
+    "Khwaab Bansal": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Trade Udhaar", "NetPaisa", "DealShare", "Embibe"],
+      "eduDetail": ["Bachelor of Technology (BTech), Minor Degree in Portfolio Management · Jul 2011 – Apr 2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Head of Strategy | Chief of Staff", "org": "63SATS Cybertech", "period": "Nov 2025 – Present" },
+        { "role": "Head of Business & Strategy", "org": "Trade Udhaar", "period": "Oct 2024 – Oct 2025" },
+        { "role": "Founder & Head of Strategy", "org": "NetPaisa", "period": "Sep 2022 – Sep 2024" },
+        { "role": "Director Strategy & CEO's Office", "org": "DealShare", "period": "Nov 2021 – Oct 2022" },
+        { "role": "Strategy & CEO Office", "org": "Embibe", "period": "Sep 2020 – Oct 2021" }
+      ]
+    },
+    "Abhishek Dhandharia": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Pariksha", "Banijay Asia", "Health On Demand", "Fremantle India Television Productions"],
+      "eduDetail": ["M.Sc. Integrated, Mathematics & Scientific Computing · 2009–2014 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder & CEO", "org": "About Films", "period": "Apr 2017 – Present" },
+        { "role": "Consultant", "org": "Pariksha", "period": "Jul 2019 – Aug 2019" },
+        { "role": "Continuity Supervisor", "org": "Banijay Asia", "period": "Jul 2018 – Sep 2018" },
+        { "role": "Consultant", "org": "Health On Demand", "period": "Apr 2018 – Sep 2018" },
+        { "role": "Assistant Director", "org": "Fremantle India Television Productions Pvt Ltd", "period": "Jan 2018 – Feb 2018" }
+      ]
+    },
+    "Amit Tiwari": {
+      "education": ["IIT Kanpur", "AIMA"],
+      "pastCompanies": ["iHub-Drishti", "Kanpur Angel Network", "Skipper Net Technologies"],
+      "eduDetail": [
+        "Masters in Science · IIT Kanpur",
+        "MBA, Information Technology, EDI, E-Commerce · 1999–2001 · AIMA"
+      ],
+      "experience": [
+        { "role": "Founder & CEO", "org": "MKT Softwares", "period": "Sep 2010 – Present" },
+        { "role": "Co-Founder & CEO", "org": "Gaatha", "period": "Jan 2019 – Present" },
+        { "role": "Non Executive Director", "org": "iHub-Drishti", "period": "Aug 2025 – Present" },
+        { "role": "Co-Founder", "org": "Kanpur Angel Network", "period": "Apr 2019 – Present" },
+        { "role": "Founder", "org": "Skipper Net Technologies", "period": "May 2010 – Present" }
+      ]
+    },
+    "Onkar Prasad": {
+      "education": ["IIT Kanpur", "Laboratory in Entrepreneurial Motivation (LEM)"],
+      "pastCompanies": ["Aarsh Management Solutions", "PoWER IIT Kanpur", "IIT Kanpur"],
+      "eduDetail": [
+        "Mtech, Industrial & Management Engineering · 2011–2013 · IIT Kanpur",
+        "Entrepreneurship/Entrepreneurial Studies · 2012 · Laboratory in Entrepreneurial Motivation (LEM)"
+      ],
+      "experience": [
+        { "role": "Founder and CEO", "org": "Promorph Capital", "period": "May 2022 – Present" },
+        { "role": "Founder & Director", "org": "EmpowerU (Promorph Solutions Pvt. Ltd.)", "period": "Mar 2015 – Present" },
+        { "role": "Project Engineer", "org": "IIT Kanpur", "period": "Jul 2013 – Feb 2015" },
+        { "role": "Operational Risk Consultant", "org": "Aarsh Management Solutions", "period": "Jul 2013 – Feb 2015" },
+        { "role": "Industrial Relationship Co-ordinator", "org": "Promotion of Work Experience and Research (PoWER), IIT Kanpur", "period": "Feb 2012 – Jun 2013" }
+      ]
+    },
+    "Atish Patel": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Apollo.io", "Abmatic AI", "NanoNets", "VMock"],
+      "eduDetail": ["B.Tech, Electrical and Electronics Engineering · 2012–2016 · IIT Kanpur"],
+      "experience": [
+        { "role": "Sr. Software Developer", "org": "Apollo.io", "period": "Feb 2025 – Present" },
+        { "role": "Technical Lead / Sr. Software Developer", "org": "Abmatic AI", "period": "Sep 2023 – Feb 2025" },
+        { "role": "Co-Founder", "org": "EquateMe", "period": "Jan 2020 – Mar 2024" },
+        { "role": "Deep Learning Engineer", "org": "NanoNets", "period": "Feb 2018 – Nov 2019" },
+        { "role": "Machine Learning Engineer", "org": "VMock", "period": "Jun 2016 – Jan 2018" }
+      ]
+    },
+    "Shubham Gupta": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["I'mbesideyou", "CarDekho", "Mitsubishi Heavy Industries"],
+      "eduDetail": ["B.Tech, Mechanical Engineering · 2010–2014 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder", "org": "Stealth", "period": "Mar 2026 – Present" },
+        { "role": "Chief Operating Officer", "org": "I'mbesideyou Inc.", "period": "Aug 2023 – Dec 2025" },
+        { "role": "Founder & COO", "org": "ConnectedH", "period": "May 2018 – Jun 2023" },
+        { "role": "Product & Strategy @ CEO's Team", "org": "CarDekho", "period": "Sep 2015 – May 2017" },
+        { "role": "Design Engineer - Steam Turbine Design for Nuclear Power Plants", "org": "Mitsubishi Heavy Industries", "period": "Oct 2014 – Sep 2015" }
+      ]
+    },
+    "Sudhakar Gorti": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["LeadSquared", "Symphony Services", "Proteans Software Solutions", "Oracle India"],
+      "eduDetail": ["B.Tech, Electrical Engineering · 1995–1999 · IIT Kanpur"],
+      "experience": [
+        { "role": "Founder and CEO", "org": "Astuto", "period": "Jul 2023 – Present" },
+        { "role": "Co-Founder and Chief Product and Technology Officer", "org": "LeadSquared", "period": "Jul 2011 – Mar 2023" },
+        { "role": "Vice President", "org": "Symphony Services", "period": "May 2010 – Jul 2011" },
+        { "role": "Co-Founder & CEO", "org": "Proteans Software Solutions", "period": "Oct 2002 – Jun 2010" },
+        { "role": "Senior Applications Engineer", "org": "Oracle India", "period": "Nov 2001 – Nov 2002" }
+      ]
+    },
+    "Nishant Shukla": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["AppsForBharat", "Spilz", "Wyse", "Mobile Premier League (MPL)"],
+      "eduDetail": ["B.Tech, Materials Science and Engineering · 2014–2018 · IIT Kanpur"],
+      "experience": [
+        { "role": "Entrepreneur in Residence", "org": "AppsForBharat", "period": "Sep 2025 – Present" },
+        { "role": "Founder", "org": "Stealth Startup", "period": "Jan 2025 – Present" },
+        { "role": "CEO & Co-Founder", "org": "Spilz", "period": "Sep 2023 – Jul 2025" },
+        { "role": "CEO and Co-Founder", "org": "Wyse", "period": "Feb 2022 – Dec 2023" },
+        { "role": "Product Manager", "org": "Mobile Premier League (MPL)", "period": "Jul 2021 – May 2022" }
+      ]
+    },
+    "Deepinder Singh Dhingra": {
+      "education": ["IIT Kanpur", "University of Massachusetts Amherst"],
+      "pastCompanies": ["Forbes Technology Council", "Samyaa", "Noodle.ai", "Mu Sigma"],
+      "eduDetail": [
+        "B.Tech, Chemical Engineering · 1994–1998 · IIT Kanpur",
+        "MS, Chemical Engineering · 1999–2001 · University of Massachusetts Amherst"
+      ],
+      "experience": [
+        { "role": "Founder & CEO", "org": "ReSure AI", "period": "Aug 2022 – Present" },
+        { "role": "Member", "org": "Forbes Technology Council", "period": "Aug 2020 – Present" },
+        { "role": "Founder, COO, CPO", "org": "Samyaa", "period": "Nov 2019 – May 2021" },
+        { "role": "Chief Product Officer", "org": "Noodle.ai", "period": "Oct 2017 – Jun 2019" },
+        { "role": "Head, Products & Strategy", "org": "Mu Sigma", "period": "Nov 2010 – Aug 2017" },
+        { "role": "Director of Innovation", "org": "Mu Sigma", "period": "Sep 2009 – Aug 2017" }
+      ]
+    },
+    "Anubhav Singh": {
+      "education": ["IIT Kanpur"],
+      "pastCompanies": ["Observe.AI", "Dubdub.ai", "Revv", "Tealthcare"],
+      "eduDetail": ["B.Tech and Minor in Industrial and Management Engineering, Chemical Engineering · 2011–2015 · IIT Kanpur"],
+      "experience": [
+        { "role": "Team Lead", "org": "Observe.AI", "period": "Nov 2024 – Present" },
+        { "role": "Co-Founder", "org": "Dubdub.ai (Acquired by Observe.ai)", "period": "Apr 2021 – Mar 2025" },
+        { "role": "Product Manager", "org": "Revv", "period": "Jul 2019 – Apr 2021" },
+        { "role": "Founder", "org": "Tealthcare", "period": "Jul 2016 – Jul 2019" },
+        { "role": "Deep Agarbatti (Startup project)", "org": "IIT Kanpur", "period": "Aug 2014 – Nov 2014" }
+      ]
+    }
+  }
+}
